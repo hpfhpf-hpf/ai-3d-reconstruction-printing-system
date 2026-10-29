@@ -1,4 +1,4 @@
-\# 基于人工智能的一体化物体三维重建与打印系统
+﻿\# 基于人工智能的一体化物体三维重建与打印系统
 
 
 
@@ -114,7 +114,7 @@ bottle-emboss-and-mcu-pipeline/
 
 │   ├── common/utils/             # 串口/扫描/网格/邮件/Qt 工具
 
-│   ├── PF\_Net/                    # 点云补全网络（ONNX 模型挂 Release）
+│   ├── PF\_Net/                    # 点云补全网络（ONNX 模型见华为云 OBS）
 
 │   ├── model/train/               # PF\_Net 训练代码
 
@@ -132,19 +132,19 @@ bottle-emboss-and-mcu-pipeline/
 
 
 
-\## 大文件（挂 gitcode Release，不进 git）
+\## 大文件（华为云 OBS 对象存储，不进 git）
 
 
 
-| 文件 | 大小 | 说明 |
+| 文件 | 大小 | 下载链接 | 说明 |
 
 |---|---|---|
 
 | `point\_netG.onnx` | 292 MB | PF\_Net 点云补全模型，放到 `激光扫描建模仪/PF\_Net/onnx\_models/` |
 
-| `DobotStudio/` | 724 MB | 越疆机械臂控制软件，解压到仓库根目录 |
+| `DobotStudio.zip` | 381 MB | https://bottle-emboss-pipeline.obs.cn-north-4.myhuaweicloud.com/DobotStudio.zip | 仓库根目录解压 |
 
-| `4月2日.mp4` | 123 MB | 演示视频 |
+| `演示视频.mp4` | 123 MB | https://bottle-emboss-pipeline.obs.cn-north-4.myhuaweicloud.com/%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91.mp4 | 演示视频 |
 
 
 
@@ -194,7 +194,7 @@ python main.py
 
 \### 3. 机械臂打印
 
-\- 从 Release 下载 DobotStudio 解压，将生成的 STL 导入切片打印。
+\- 从华为云 OBS 下载 DobotStudio.zip 解压，将生成的 STL 导入切片打印。
 
 
 
@@ -213,6 +213,8 @@ python main.py
 \- 发布：开发者作品展览馆（训练营选择"华为开发者大赛-福建区域赛"）
 
 \- 详细方案见 `docs/方案文档.md`，发布说明见 `docs/作品说明.md`。
+
+
 
 
 
